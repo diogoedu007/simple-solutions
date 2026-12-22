@@ -1,24 +1,34 @@
-# Simple Solutions
+# Bella Move
 
-s
+Aplicativo de bem-estar e organização de treinos semanais, com identidade visual minimalista em lilás e branco.
 
-This project was built with [Lovable](https://lovable.dev).
+## Primeira versão
 
-## Build with Lovable
+- Painel inicial com resumo da semana e progresso.
+- Planejamento de 5 dias de treino e 2 dias de descanso.
+- Treinos planejados para sessões de aproximadamente 30 minutos.
+- Biblioteca inicial de exercícios com imagens, instruções e links para vídeos explicativos.
+- Marcação de treinos concluídos.
+- Configuração de horário de lembrete (nesta versão, o horário fica no estado da sessão; notificações persistentes serão implementadas depois).
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/ebef06a3-0370-4d4a-9d8f-14c5066ca8b0).
+## Executar localmente
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Requer Node.js 18 ou superior.
 
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
+npm install
 npm run dev
 ```
+
+Para validar a versão de produção:
+
+```bash
+npm run build
+```
+
+## Tecnologias
+
+- React
+- TypeScript
+- Vite
+- Lucide React
